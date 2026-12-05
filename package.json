@@ -1,0 +1,9 @@
+{
+  "name": "prime-checker-module",
+  "version": "1.0.0",
+  "description": "Un modulo per verificare i numeri primi",
+  "keywords": ["prime", "checker"],
+  "author": "Il tuo Nome",
+  "license": "MIT",
+  "type": "commonjs"
+}
